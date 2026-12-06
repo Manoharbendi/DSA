@@ -16,3 +16,12 @@ class Solution:
             j += 1
 
         return unique
+
+
+        print(nums[:unique])
+
+# nums = [1, 2, 3, 2, 3]
+# unique = 3
+# nums[:unique]--------------->>>> list[start:end]
+# Python interprets it as:
+# nums[0:3]
