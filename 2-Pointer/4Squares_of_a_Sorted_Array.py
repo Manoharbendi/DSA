@@ -4,7 +4,6 @@ from typing import List
 class Solution:
     def sortedSquares(self, nums: List[int]) -> List[int]:
 
-        n = len(nums)
         neg = []
         pos = []
 
@@ -33,7 +32,9 @@ class Solution:
         # Square positive numbers
         pos = [x * x for x in pos]
 
-        n, m = len(neg), len(pos)
+        # Find lengths of both arrays
+        n = len(neg)
+        m = len(pos)
 
         res = []
 
@@ -59,3 +60,14 @@ class Solution:
             j += 1
 
         return res
+
+
+# Execute the code
+if __name__ == "__main__":
+    nums = [-4, -1, 0, 3, 10]
+
+    solution = Solution()
+    result = solution.sortedSquares(nums)
+
+    print("Input:", nums)
+    print("Output:", result)
